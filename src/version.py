@@ -1,0 +1,2 @@
+# version of the application
+version = "1.0.0"
